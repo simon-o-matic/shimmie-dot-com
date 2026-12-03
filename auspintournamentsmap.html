@@ -3,7 +3,7 @@
     <html>
       <head>
         <meta charset="UTF-8"/>
-        <title>AusPinMap embedded map</title>
+        <title>Australian Pinball Distribution</title>
 
         <!--Uber Font-->
         <link rel="stylesheet" href="https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/uber-fonts/4.0.0/superfine.css">
@@ -225,7 +225,7 @@
             console.warn('[kepler.gl]', WARNING_MESSAGE);
           }
 
-          const branding = {"appName":"AusPinMap","appWebsite":"https://shimmie.com/auspintournamentsmap.html","appIcon":null,"appNameColor":"#b81fd6"};
+          const branding = {"appName":"Australian Pinball Distribution","appWebsite":"https://shimmie.com/auspintournamentsmap.html","appIcon":null,"appNameColor":"#b81fd6"};
 
           /** STORE **/
           // Pre-seed styleType so the correct basemap fetch starts on the very
@@ -293,12 +293,12 @@
                 {
                   className: fixed ? "logo-container" : "side-panel-logo",
                   style: fixed
-                    ? {position: "fixed", zIndex: 10000, padding: "4px", display: "flex", alignItems: "center"}
+                    ? {position: "fixed", zIndex: 10000, padding: "8px 12px 8px 8px", display: "flex", alignItems: "flex-start", background: "rgba(41, 50, 60, 0.85)", borderBottomRightRadius: "6px"}
                     : {display: "flex", alignItems: "flex-start"}
                 },
                 react.createElement(
                   "div",
-                  {style: {marginTop: fixed ? 0 : "3px"}},
+                  {style: {marginTop: "3px"}},
                   icon
                 ),
                 react.createElement(
@@ -321,6 +321,22 @@
                       }
                     },
                     react.createElement("span", {style: {color: branding.appNameColor}}, branding.appName)
+                  ),
+                  react.createElement(
+                    "div",
+                    {style: {color: "#d3d8e0", fontFamily: "ff-clan-web-pro, 'Helvetica Neue', Helvetica, sans-serif", fontSize: "12px", lineHeight: "18px"}},
+                    "by Shimmie."
+                  ),
+                  react.createElement(
+                    "div",
+                    {style: {color: "#d3d8e0", fontFamily: "ff-clan-web-pro, 'Helvetica Neue', Helvetica, sans-serif", fontSize: "12px", lineHeight: "18px"}},
+                    "Also see ",
+                    react.createElement(
+                      "a",
+                      {href: "https://pinwin.ai", target: "_blank", rel: "noopener noreferrer",
+                       style: {color: "#1fbad6", textDecoration: "underline", pointerEvents: "auto"}},
+                      "pinwin.ai"
+                    )
                   ),
                   !fixed && props && props.version
                     ? react.createElement(
