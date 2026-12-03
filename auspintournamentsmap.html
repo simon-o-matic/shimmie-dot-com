@@ -5,14 +5,11 @@
         <meta charset="UTF-8"/>
         <title>Australian Pinball Distribution</title>
 
-        <!-- Google Analytics (GA4, shared with pinwin.ai) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-WR8SJJ0M1Y"></script>
+        <!-- Vercel Web Analytics (page views; enable Analytics in the Vercel project) -->
         <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-WR8SJJ0M1Y');
+          window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
         </script>
+        <script defer src="/_vercel/insights/script.js"></script>
 
         <!--Uber Font-->
         <link rel="stylesheet" href="https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/uber-fonts/4.0.0/superfine.css">
